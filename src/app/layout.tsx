@@ -22,6 +22,10 @@ export const metadata: Metadata = {
   title: "NIVORA Hospitality Amenities | Premium Guest Amenities for Hotels & Resorts",
   description: "Based in Jaipur, India, NIVORA specializes in premium, customizable hospitality amenities including toiletries, dry amenities, food & beverage items, and personal care products. Enhancing every guest experience.",
   keywords: "hospitality amenities, hotel toiletries, guest amenities, NIVORA, Jaipur, custom branding, hotel supplies",
+  icons: {
+    icon: "/favicon.ico",
+    apple: "/logo.png",
+  },
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
