@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   keywords: "hospitality amenities, hotel toiletries, guest amenities, NIVORA, Jaipur, custom branding, hotel supplies",
   icons: {
     icon: "/favicon.ico",
-    apple: "/logo.png",
+    apple: "/apple-touch-icon.png",
   },
 };
 
