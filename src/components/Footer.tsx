@@ -34,7 +34,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="border-t border-cream/20 mt-10 pt-6 text-center text-sm text-cream/60">
-          © {new Date().getFullYear()} NIVORA Hospitality Amenities. All rights reserved. | Crafted with care in Jaipur.
+          © 2026 NIVORA Hospitality Amenities. All rights reserved. | Crafted with care in Jaipur.
         </div>
       </div>
     </footer>
