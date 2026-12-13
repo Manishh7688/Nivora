@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useState } from "react";
 
 export default function Header() {
@@ -10,11 +11,21 @@ export default function Header() {
     <header className="bg-white/95 backdrop-blur-md shadow-sm sticky top-0 z-50 border-b border-gold/20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
-          <Link href="/" className="flex items-center gap-3">
-            <div className="text-2xl font-bold font-serif text-maroon tracking-wide">
-              NIVORA
+          <Link href="/" className="flex items-center gap-2">
+            <Image
+              src="/logo.png"
+              alt="NIVORA"
+              width={56}
+              height={56}
+              className="object-contain"
+              priority
+            />
+            <div className="hidden sm:block">
+              <div className="text-xl font-bold font-serif text-maroon tracking-wide leading-tight">
+                NIVORA
+              </div>
+              <span className="text-xs text-gold font-medium">Hospitality Amenities</span>
             </div>
-            <span className="hidden sm:block text-sm text-gold font-medium">Hospitality Amenities</span>
           </Link>
 
           {/* Desktop Nav */}
