@@ -9,10 +9,10 @@ const features = [
 ];
 
 const categories = [
-  { title: "Toilet Products", desc: "Shampoos, Shower Gels, Moisturizers, Conditioners, Soaps & Mega Packs", image: "/images/shampoo.png", href: "/products#toiletries" },
+  { title: "Toilet Products", desc: "Shampoos, Shower Gels, Moisturizers, Conditioners, Soaps & Mega Packs", image: "/images/showergel.jpg", href: "/products#toiletries" },
   { title: "Dry Amenities", desc: "Dental Kits, Medi Kits, Laundry Bags, Disposal Bags & Garbage Bags", image: "/images/dry-amenities.jpg", href: "/products#dry" },
-  { title: "Food & Beverage", desc: "Tea, Coffee, Sugar Sachets, Milk Powder & Paper Coasters", image: "/images/fb-amenities.png", href: "/products#fb" },
-  { title: "Personal Care", desc: "Combs, Shaving Kits, Slippers, Shower Caps, DND Cards & More", image: "/images/personal-care.png", href: "/products#personal" },
+  { title: "Food & Beverage", desc: "Tea, Coffee, Sugar Sachets, Milk Powder & Paper Coasters", image: "/images/soap.jpg", href: "/products#fb" },
+  { title: "Personal Care", desc: "Combs, Shaving Kits, Slippers, Shower Caps, DND Cards & More", image: "/images/about.jpg", href: "/products#personal" },
 ];
 
 export default function Home() {
